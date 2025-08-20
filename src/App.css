@@ -1,0 +1,203 @@
+*{
+ margin: 0px;
+ padding: 0px;
+}
+header{
+  display: flex;
+  gap: 3rem;
+  justify-content: center;
+}
+span{
+  color: red;
+}
+.sgn{
+  width: 80px;
+  height: 30px;
+  background-color: rgb(223, 65, 65);
+  border: none;
+  font-size: 20px;
+}
+
+header button:hover{
+  border: rgba(77, 68, 68, 0.847) 2px solid;
+  border-radius: 5px;
+
+}
+
+header input{
+  width: 400px;
+}
+nav ul{
+  display: flex;
+  gap: 2rem;
+  margin-top: 1%;
+  position: relative;
+  /* top: 11%; */
+  left: 12%;
+}
+nav ul li{
+  list-style: none;
+}
+.image{
+  margin-top: 1%;
+
+}
+.s2{
+  height: 400px;
+  width: 100%;
+}
+nav a{
+  text-decoration: none;
+}
+.recomm{
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.recomm img{
+  height: 300px;
+  width: 300px;
+}
+.recomsection{
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.recomsection h1{
+  font-size: 30px;
+  text-transform: capitalize;
+  margin-left: 6%;
+}
+.primer{
+  background-color: rgb(62, 59, 82);
+  height: 500px;
+  width: 100%;
+  margin-top: 3%;
+
+}
+.logo{
+margin-left: 5%;
+margin-top: -4%;
+color: white;
+}
+.img1{
+  height: 40px;
+  width: 40px;
+  border-radius:50% ;
+  margin-top: 3%;
+  margin-left: 1%;
+  
+}
+.pri{
+  margin-top: 3%;
+  margin-left: 5%;
+  color: white;
+}
+.brand img{
+  height: 300px;
+  width: 300px;
+  border-radius: 4%;
+}
+.brand{
+  margin-left: 4%;
+  display: flex;
+  gap: 1rem;
+  /* justify-content: center; */
+}
+.text{
+  display: flex;
+  gap: 10rem;
+  /* font-size: 20px; */
+}
+.text h3{
+  height: 20px;
+  width: 110px;
+  margin-top: -1.8%;
+  margin-left: 3.8%;
+  background-color: red;
+  color: white;
+  border-radius: 2px;
+}
+.music{
+  display: flex;
+  gap: 1rem;
+justify-content: center;
+margin-top: 2%;
+}
+.st{
+  margin-top: 2%;
+  margin-left: 5%;
+}
+.music img{
+  height: 300px;
+  width: 250px;
+}
+.textmusic{
+  display: flex;
+  gap: 9rem;
+justify-content: center;
+margin-top: 1%;
+}
+.search{
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 1%;
+}
+.search div{
+  height: 50px;
+  width: 170px;
+  background-color: rgba(202, 189, 189, 0.546);
+  border-radius: 3px;
+  text-align: center;
+}
+.search div h4{
+  color: rgba(255, 0, 0, 0.831);
+  text-transform: capitalize;
+}
+.search div p{
+  color: gray;
+}
+.se{
+  margin-top: 2%;
+  margin-left: 7%;
+  text-transform: capitalize;
+}
+.footer{
+  margin-top:7%;
+  height: 160px;
+  width: 100%;
+  background-color: rgb(51, 49, 49);
+  color: white;
+}
+.footer h5{
+  font-size: 20px;
+  font-weight: lighter;
+  margin-left: 2%;
+  /* margin-top: 8%; */
+  color: white;
+}
+.footer button{
+  height: 35px;
+  width: 140px;
+border: 2px solid;
+background-color: rgb(190, 71, 141);
+color: white;
+margin-left: 80%;
+font-size: 20px;
+
+
+}
+.footer span{
+  color: red;
+  
+}
+.footer h1{
+  margin-left: 40%;
+  font-size: 35px;
+}
+.footer p{
+  color: gray;
+  font-size: 13px;
+  text-align: center;
+}
